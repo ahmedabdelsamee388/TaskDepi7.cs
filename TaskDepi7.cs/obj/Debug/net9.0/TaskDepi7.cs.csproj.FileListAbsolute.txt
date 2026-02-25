@@ -1,0 +1,14 @@
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\bin\Debug\net9.0\TaskDepi7.cs.exe
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\bin\Debug\net9.0\TaskDepi7.cs.deps.json
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\bin\Debug\net9.0\TaskDepi7.cs.runtimeconfig.json
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\bin\Debug\net9.0\TaskDepi7.cs.dll
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\bin\Debug\net9.0\TaskDepi7.cs.pdb
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\obj\Debug\net9.0\TaskDepi7.cs.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\obj\Debug\net9.0\TaskDepi7.cs.AssemblyInfoInputs.cache
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\obj\Debug\net9.0\TaskDepi7.cs.AssemblyInfo.cs
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\obj\Debug\net9.0\TaskDepi7.cs.csproj.CoreCompileInputs.cache
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\obj\Debug\net9.0\TaskDepi7.cs.dll
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\obj\Debug\net9.0\refint\TaskDepi7.cs.dll
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\obj\Debug\net9.0\TaskDepi7.cs.pdb
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\obj\Debug\net9.0\TaskDepi7.cs.genruntimeconfig.cache
+E:\Project C#\ahmed388.CS\C##\TaskDepi7.cs\TaskDepi7.cs\obj\Debug\net9.0\ref\TaskDepi7.cs.dll
